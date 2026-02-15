@@ -1,0 +1,4 @@
+C:\Documents and Settings\mt\Plocha\mato\programy\Games\Crossword\src\8smerovka1\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\mt\Plocha\mato\programy\Games\Crossword\src\8smerovka1\obj\Debug\_8smerovka.AboutBox1.resources
+C:\Documents and Settings\mt\Plocha\mato\programy\Games\Crossword\src\8smerovka1\obj\Debug\_8smerovka.Form1.resources
+C:\Documents and Settings\mt\Plocha\mato\programy\Games\Crossword\src\8smerovka1\obj\Debug\Osemsmerovka.csproj.GenerateResource.Cache
